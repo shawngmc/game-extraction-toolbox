@@ -49,6 +49,7 @@ class ACACTask(BaseTask):
         out_files.extend(self._handle_thunderx(src_contents, file_ver))
         out_files.extend(self._handle_salamand(src_contents, file_ver))
         out_files.extend(self._handle_twinbee(src_contents, file_ver))
+        out_files.extend(self._handle_scramble(src_contents, file_ver))
 
         if out_files:
             for out_file_entry in out_files:
@@ -819,6 +820,70 @@ class ACACTask(BaseTask):
         func_map['krom'] = helpers.existing_files_helper(krom_file_map)
         out_files.append({'filename': 'twinbee.zip', 'contents': helpers.build_rom(contents, func_map)})
 
+        return out_files
+
+        
+
+    def _handle_scramble(self, contents, version):
+        extract_metadata = self._get_extract_metadata('Scramble')
+        contents = transforms.cut(contents, 
+            int(extract_metadata['versions'][version]['start'], 0),
+            length=extract_metadata['length'])
+        lzd = lzma.LZMADecompressor()
+        contents = lzd.decompress(contents)
+        out_files = []
+        func_map = {}
+
+        # Scramble PROMs
+        def scramble_proms(contents):
+            filenames = [
+                "c01s.6e"
+            ]
+            chunk = transforms.cut(contents, 0x6800, length = 0x20)
+            return dict(zip(filenames, [chunk]))
+        func_map['proms'] = scramble_proms
+
+        # Scramble GFX1
+        def scramble_gfx1(contents):
+            filenames = [
+                "c1.5h",
+                "c2.5f"
+            ]
+            contents = transforms.cut(contents, 0x5800, length = 0x1000)
+            chunks = transforms.equal_split(contents, len(filenames))
+            return dict(zip(filenames, chunks))
+        func_map['gfx1'] = scramble_gfx1
+
+        # Scramble Audio CPU
+        def scramble_audiocpu(contents):
+            filenames = [
+                "ot1.5c",
+                "ot2.5d",
+                "ot3.5e"
+            ]
+            contents = transforms.cut(contents, 0x4000, length = 0x1800)
+            chunks = transforms.equal_split(contents, len(filenames))
+            return dict(zip(filenames, chunks))
+        func_map['audiocpu'] = scramble_audiocpu
+
+        # Scramble Main CPU
+        def scramble_maincpu(contents):
+            filenames = [
+                "s1.2d",
+                "s2.2e",
+                "s3.2f",
+                "s4.2h",
+                "s5.2j",
+                "s6.2l",
+                "s7.2m",
+                "s8.2p"
+            ]
+            contents = transforms.cut(contents, 0x0, length = 0x4000)
+            chunks = transforms.equal_split(contents, len(filenames))
+            return dict(zip(filenames, chunks))
+        func_map['maincpu'] = scramble_maincpu
+
+        out_files.append({'filename': 'scramble.zip', 'contents': helpers.build_rom(contents, func_map)})
         return out_files
 
     def lzma_multi_decomp(self, in_data, out_dir):
