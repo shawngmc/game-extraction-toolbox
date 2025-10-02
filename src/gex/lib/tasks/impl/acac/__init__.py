@@ -842,7 +842,6 @@ class ACACTask(BaseTask):
             chunk = transforms.cut(contents, 0x6800, length = 0x20)
             return dict(zip(filenames, [chunk]))
         func_map['proms'] = scramble_proms
-        common_file_map = helpers.process_rom_files(contents, func_map)
 
         # Scramble GFX1
         def scramble_gfx1(contents):
@@ -854,7 +853,6 @@ class ACACTask(BaseTask):
             chunks = transforms.equal_split(contents, len(filenames))
             return dict(zip(filenames, chunks))
         func_map['gfx1'] = scramble_gfx1
-        common_file_map = helpers.process_rom_files(contents, func_map)
 
         # Scramble Audio CPU
         def scramble_audiocpu(contents):
@@ -867,7 +865,6 @@ class ACACTask(BaseTask):
             chunks = transforms.equal_split(contents, len(filenames))
             return dict(zip(filenames, chunks))
         func_map['audiocpu'] = scramble_audiocpu
-        common_file_map = helpers.process_rom_files(contents, func_map)
 
         # Scramble Main CPU
         def scramble_maincpu(contents):
