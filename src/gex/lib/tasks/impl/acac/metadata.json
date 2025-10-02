@@ -630,10 +630,36 @@
             },
             {
                 "game": "Scramble",
-                "filename": "N/A",
-                "status": "no-rom",
+                "filename": "scramble.zip",
+                "status": "good",
                 "system": "Arcade",
-                "notes": []
+                "notes": [],
+                "extract": {
+                    "versions": {
+                        "Steam2023": { "start": "0x4CE4A0" },
+                        "Steam2022": { "start": "0x4CE410" }
+                    },
+                    "length": 12106
+                },
+                "verify": {
+                    "type": "zip",
+                    "entries": {
+                        "c01s.6e": {"size": 32, "crc": "4E3CAEAB"},
+                        "c1.5h": {"size": 2048, "crc": "11FD2887"},
+                        "c2.5f": {"size": 2048, "crc": "4708845B"},
+                        "ot1.5c": {"size": 2048, "crc": "BCD297F0"},
+                        "ot2.5d": {"size": 2048, "crc": "DE7912DA"},
+                        "ot3.5e": {"size": 2048, "crc": "BA2FA933"},
+                        "s1.2d": {"size": 2048, "crc": "EA35CCAA"},
+                        "s2.2e": {"size": 2048, "crc": "E7BBA1B3"},
+                        "s3.2f": {"size": 2048, "crc": "12D7FC3E"},
+                        "s4.2h": {"size": 2048, "crc": "B59360EB"},
+                        "s5.2j": {"size": 2048, "crc": "4919A91C"},
+                        "s6.2l": {"size": 2048, "crc": "26A4547B"},
+                        "s7.2m": {"size": 2048, "crc": "0BB49470"},
+                        "s8.2p": {"size": 2048, "crc": "6A5740E5"}
+                    }
+                }
             }
         ],
         "notes": {
