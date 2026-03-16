@@ -5,8 +5,8 @@
                 "filename": "capcom_disney_afternoon.exe",
                 "versions": {
                     "Steam": {
-                        "crc": "6F75A8A1",
-                        "size": 11639296
+                        "crc": "D92A4A3E",
+                        "size": 11840544
                     }
                 }
             }
@@ -19,14 +19,14 @@
                 "system": "NES",
                 "filename": "Chip n Dale - Rescue Rangers (DAC).nes",
                 "status": "good",
-                "notes": [],
+                "notes": ["Updated to handle v1.0.0.43 (MAY 2025) version of executable"],
                 "verify": {
                     "type": "crc",
                     "crc": "F3396499",
                     "size": 262160
                 },
                 "sections": {
-                    "prg": {"start": "0x7F2F30", "length": "0x40000"}
+                    "prg": {"start": "0x7F3EC0", "length": "0x40000"}
                 },
                 "header": "4E45531A081010000000000000000000"
             },
@@ -35,14 +35,14 @@
                 "system": "NES",
                 "filename": "Chip n Dale - Rescue Rangers 2 (DAC).nes",
                 "status": "good",
-                "notes": [],
+                "notes": ["Updated to handle v1.0.0.43 (MAY 2025) version of executable"],
                 "verify": {
                     "type": "crc",
                     "crc": "A8D3A5F9",
                     "size": 262160
                 },
                 "sections": {
-                    "prg": {"start": "0x832F30", "length": "0x40000"}
+                    "prg": {"start": "0x833EC0", "length": "0x40000"}
                 },
                 "header": "4E45531A081010000000000000000000"
             },
@@ -51,15 +51,15 @@
                 "system": "NES",
                 "filename": "Darkwing Duck (DAC).nes",
                 "status": "good",
-                "notes": [],
+                "notes": ["Updated to handle v1.0.0.43 (MAY 2025) version of executable"],
                 "verify": {
                     "type": "crc",
-                    "crc": "A8D3A5F9",
+                    "crc": "8074C9E8",
                     "size": 262160
                 },
                 "sections": {
-                    "prg": {"start": "0x792F30", "length": "0x20000"},
-                    "cha": {"start": "0x772F30", "length": "0x20000"}
+                    "prg": {"start": "0x793EC0", "length": "0x20000"},
+                    "cha": {"start": "0x773EC0", "length": "0x20000"}
                 },
                 "header": "4E45531A081010000000000000000000"
             },
@@ -68,14 +68,14 @@
                 "system": "NES",
                 "filename": "DuckTales (DAC).nes",
                 "status": "good",
-                "notes": [],
+                "notes": ["Updated to handle v1.0.0.43 (MAY 2025) version of executable"],
                 "verify": {
                     "type": "crc",
                     "crc": "76CAE92F",
                     "size": 131088
                 },
                 "sections": {
-                    "prg": {"start": "0x7B2F30", "length": "0x20000"}
+                    "prg": {"start": "0x7B3EC0", "length": "0x20000"}
                 },
                 "header": "4E45531A080021000000000000000000"
             },
@@ -84,14 +84,14 @@
                 "system": "NES",
                 "filename": "DuckTales 2 (DAC).nes",
                 "status": "good",
-                "notes": [],
+                "notes": ["Updated to handle v1.0.0.43 (MAY 2025) version of executable"],
                 "verify": {
                     "type": "crc",
                     "crc": "64018A4D",
                     "size": 131088
                 },
                 "sections": {
-                    "prg": {"start": "0x7D2F30", "length": "0x20000"}
+                    "prg": {"start": "0x7D3EC0", "length": "0x20000"}
                 },
                 "header": "4E45531A080021000000000000000000"
             },
@@ -100,18 +100,18 @@
                 "system": "NES",
                 "filename": "TaleSpin (DAC).nes",
                 "status": "good",
-                "notes": [],
+                "notes": ["Updated to handle v1.0.0.43 (MAY 2025) version of executable"],
                 "verify": {
                     "type": "crc",
                     "crc": "C4CDEF75",
                     "size": 262160
                 },
                 "sections": {
-                    "prg": {"start": "0x872F30", "length": "0x40000"}
+                    "prg": {"start": "0x873EC0", "length": "0x40000"}
                 },
                 "header": "4E45531A081010000000000000000000"
             }
         ],
-        "notes": {}
+        "notes": {"Updated to handle v1.0.0.43 (MAY 2025) version of executable"}
     }
 }
