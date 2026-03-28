@@ -1,0 +1,1111 @@
+{
+    "in": {
+        "files": {
+            "ATLANTI1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "ATLANTI1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "DABA381B012FFA33942C0F8A5372F943C8A46EFC",
+                        "size": 510644
+                    }
+                }
+            },
+            "BARNSTO1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "BARNSTO1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "3262251990AE04207E61776B21641C2FF88A5E01",
+                        "size": 531824
+                    }
+                }
+            },
+            "BEAMRID1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "BEAMRID1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "9C3A5E29BECA2E4FAB992FD2A8E1B6440FFC3A65",
+                        "size": 590128
+                    }
+                }
+            },
+            "BOXING1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "BOXING1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "EECD0FD305B159B098C0007FCD05B84CB8360929",
+                        "size": 449904
+                    }
+                }
+            },
+            "BRIDGE1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "BRIDGE1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "02755729709FDFF1CD98601D849EABC9DE41D7CB",
+                        "size": 539140
+                    }
+                }
+            },
+            "CHECKER1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "CHECKER1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "E1F6E8A1279269A8A57CB05B027573605DB5BC85",
+                        "size": 410032
+                    }
+                }
+            },
+            "CHOPPER1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "CHOPPER1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "2E88D308E90500CF4283FEBEE312BA72CDD7F212",
+                        "size": 576304
+                    }
+                }
+            },
+            "COMMAND1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "COMMAND1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "A76AB76904883E2333FFA9C4114BE62CD97C1DA8",
+                        "size": 667444
+                    }
+                }
+            },
+            "COSMIC1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "COSMIC1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "5473BE311AAFA681E56E5C54953EF69F1142402D",
+                        "size": 326728
+                    }
+                }
+            },
+            "CRACKPO1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "CRACKPO1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "8E6887C716B5F136523F489D26061BC692E79046",
+                        "size": 758144
+                    }
+                }
+            },
+            "DECATHL1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "DECATHL1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "6C79E8A7F0A7B171DED8C8BB5E1176A23658DE22",
+                        "size": 585464
+                    }
+                }
+            },
+            "DEMONAT1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "DEMONAT1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "18E8146A5FD1F8A1A8C4662AAEDD32FA03E2D4A9",
+                        "size": 460724
+                    }
+                }
+            },
+            "DOLPHIN1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "DOLPHIN1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "FD59E3223439996FDD1D784D2E8C7207F7867BB6",
+                        "size": 622124
+                    }
+                }
+            },
+            "DRAGSTE1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "DRAGSTE1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "0D4A9AA75C4E40D64C22B4C80A05B871F3C19AF0",
+                        "size": 514224
+                    }
+                }
+            },
+            "ENDURO1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "ENDURO1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "49CFB644476B8CC1A73812B39CB944B6D95146C6",
+                        "size": 621124
+                    }
+                }
+            },
+            "F14TOMC": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "F14TOMC.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "E291428BABAF374015F9C018FFDA8DFB5AC39185",
+                        "size": 661824
+                    }
+                }
+            },
+            "FISHING1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "FISHING1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "CB5C9C464140EB227367034A4E6BBE078A87FE40",
+                        "size": 603504
+                    }
+                }
+            },
+            "FREEWAY1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "FREEWAY1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "9C140EB14CC487B3E6CF151A60F7710A427F7110",
+                        "size": 558896
+                    }
+                }
+            },
+            "FROSTBI1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "FROSTBI1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "EC7F2978C8E42400AC6ED4C3F76C54FF47C48D54",
+                        "size": 631724
+                    }
+                }
+            },
+            "GRANDPR1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "GRANDPR1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "BBB3DC0A5DED91D5D14C630231630AB92A4DB71E",
+                        "size": 535472
+                    }
+                }
+            },
+            "HERO1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "HERO1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "740C754D72F6A9F03BD0E8A4EE306CB4C8713AAF",
+                        "size": 648560
+                    }
+                }
+            },
+            "ICEHOCK1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "ICEHOCK1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "32DB73E93B36A92AE2D96BE023ED6E87CA19933F",
+                        "size": 476036
+                    }
+                }
+            },
+            "KABOBBE1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "KABOBBE1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "07414C4AE132A6B534493E972B5436B7E3C12C9B",
+                        "size": 349768
+                    }
+                }
+            },
+            "THWOCKE1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF1"
+                ],
+                "filename": "THWOCKE1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "D5E1B2048E2AD63FE922EF73F7683F12CCFCEBA7",
+                        "size": 263152
+                    }
+                }
+            },
+            "KABOOM1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "KABOOM1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "68BA9813E858BDFC17E77B17AADF7099C25D466F",
+                        "size": 501296
+                    }
+                }
+            },
+            "KEYSTON1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "KEYSTON1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "7879630AF06D8CA368D1EDBD54513A9753076D0F",
+                        "size": 751364
+                    }
+                }
+            },
+            "LASERBL1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "LASERBL1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "F60DA86BCBB324A6421E645BEE1546F21402D79C",
+                        "size": 483440
+                    }
+                }
+            },
+            "MEGAMAN1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "MEGAMAN1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "31B7974E712E0AD1A044256CC80AD42F5FEBC873",
+                        "size": 567792
+                    }
+                }
+            },
+            "MOONSWE1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "MOONSWE1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "EBA4AE0AE1AAB784149AD21D5369D1F2354A294A",
+                        "size": 444340
+                    }
+                }
+            },
+            "OINK1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "OINK1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "82202E45B8E085ADE4BC059A433DDB6C16FA68FB",
+                        "size": 686144
+                    }
+                }
+            },
+            "PETEROS1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "PETEROS1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "F1B22DE72CF5382BB66030DE14D27F51B37EBA83",
+                        "size": 581360
+                    }
+                }
+            },
+            "PITFALL1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "PITFALL1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "1D4D4C73A468C0C158E72665475D4588D830A19A",
+                        "size": 553924
+                    }
+                }
+            },
+            "PITFALL2": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "PITFALL2.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "FC0785C8FA625A83CF3C1F402ED8D140A3BDB78A",
+                        "size": 521628
+                    }
+                }
+            },
+            "PLAQUE1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "PLAQUE1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "BE62950464C71CC7311365ADA418214CAA292EA9",
+                        "size": 801260
+                    }
+                }
+            },
+            "PRESSUR1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "PRESSUR1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "A064C092B66050BC8A3F0120ECF4AB342DA7E20C",
+                        "size": 683900
+                    }
+                }
+            },
+            "PRIVATE1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "PRIVATE1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "5604FB4778A397FCB32EC30CCB8F863B1839B326",
+                        "size": 1097728
+                    }
+                }
+            },
+            "RAMPAGE1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "RAMPAGE1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "1637EB2B516B99583A23BB13CA88D7243593416A",
+                        "size": 689820
+                    }
+                }
+            },
+            "RIVERR1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "RIVERR1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "4DCBDF3C881DC29EC80DF9D65840A0C951216084",
+                        "size": 645188
+                    }
+                }
+            },
+            "RIVERR2": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "RIVERR2.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "A32E7D891B4F824EDB950DAD050462E6A50405CC",
+                        "size": 538464
+                    }
+                }
+            },
+            "ROBOTT1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "ROBOTT1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "8B9B75090BC767C7C65EB543C9AB7F8CDA9F2B68",
+                        "size": 628548
+                    }
+                }
+            },
+            "SEAQUES1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "SEAQUES1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "EFAA297BF45D9D0B062638CCEF04BB9551483FAF",
+                        "size": 668932
+                    }
+                }
+            },
+            "SKATEBO1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "SKATEBO1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "10F7607A86167E760744CDA216C4D8CA324F6952",
+                        "size": 529180
+                    }
+                }
+            },
+            "SKIING1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "SKIING1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "BE57541ED196E8D4D942D8D849FDC8A61F0AFD9F",
+                        "size": 624728
+                    }
+                }
+            },
+            "SKYJINK1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "SKYJINK1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "4B41912437548F59970FD68A9DAFC6C60B05801A",
+                        "size": 480004
+                    }
+                }
+            },
+            "SPACESH1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "SPACESH1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "44C214862F26F106F84C9C7F1A859405B0C00C6D",
+                        "size": 1055792
+                    }
+                }
+            },
+            "SPIDER1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "SPIDER1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "2302949C0CF450A329597E293602BC1FCFBCC6A9",
+                        "size": 616424
+                    }
+                }
+            },
+            "STAMPED1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "STAMPED1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "10BB7E71E074830292D431F6609C82012A19B061",
+                        "size": 497392
+                    }
+                }
+            },
+            "STARMAS1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "STARMAS1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "69B8372502E733844218BAF0FB5D296F22687ACF",
+                        "size": 572952
+                    }
+                }
+            },
+            "TENNIS1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "TENNIS1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "4D7C709C7BCB49BBE607F60233B2125925EC39E8",
+                        "size": 521968
+                    }
+                }
+            },
+            "TITLEMA1": {
+                "rel_path": [
+                    "CLASSICS",
+                    "RPF2"
+                ],
+                "filename": "TITLEMA1.RPF",
+                "versions": {
+                    "PS2": {
+                        "sha": "20DC0A623124AF8BDAE2891E99FF4060C0C87E12",
+                        "size": 553584
+                    }
+                }
+            }
+        }
+    },
+    "out": {
+        "files": [
+            {
+                "game": "ATLANTI1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "ATLANTI1/rom.bin",
+                "notes": [
+                    "RPF contains 9 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif"
+                ]
+            },
+            {
+                "game": "BARNSTO1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "BARNSTO1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "BEAMRID1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "BEAMRID1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "BOXING1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "BOXING1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "BRIDGE1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "BRIDGE1/rom.bin",
+                "notes": [
+                    "RPF contains 13 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif"
+                ]
+            },
+            {
+                "game": "CHECKER1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "CHECKER1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "CHOPPER1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "CHOPPER1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "COMMAND1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "COMMAND1/rom.bin",
+                "notes": [
+                    "RPF contains 9 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif"
+                ]
+            },
+            {
+                "game": "COSMIC1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "COSMIC1/rom.bin",
+                "notes": [
+                    "RPF contains 10 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif"
+                ]
+            },
+            {
+                "game": "CRACKPO1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "CRACKPO1/rom.bin",
+                "notes": [
+                    "RPF contains 16 files: image010.gif, cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif, image009.gif"
+                ]
+            },
+            {
+                "game": "DECATHL1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "DECATHL1/rom.bin",
+                "notes": [
+                    "RPF contains 22 files: image010.gif, image011.gif, image012.gif, image013.gif, image014.gif, image015.gif, image016.gif, cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif, image009.gif"
+                ]
+            },
+            {
+                "game": "DEMONAT1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "DEMONAT1/rom.bin",
+                "notes": [
+                    "RPF contains 9 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif"
+                ]
+            },
+            {
+                "game": "DOLPHIN1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "DOLPHIN1/rom.bin",
+                "notes": [
+                    "RPF contains 15 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif, image009.gif"
+                ]
+            },
+            {
+                "game": "DRAGSTE1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "DRAGSTE1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "ENDURO1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "ENDURO1/rom.bin",
+                "notes": [
+                    "RPF contains 13 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif"
+                ]
+            },
+            {
+                "game": "F14TOMC",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "F14TOMC/rom.bin",
+                "notes": [
+                    "RPF contains 16 files: image010.gif, cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif, image009.gif"
+                ]
+            },
+            {
+                "game": "FISHING1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "FISHING1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "FREEWAY1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "FREEWAY1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "FROSTBI1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "FROSTBI1/rom.bin",
+                "notes": [
+                    "RPF contains 15 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, frostbite us.bin, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif"
+                ]
+            },
+            {
+                "game": "GRANDPR1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "GRANDPR1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "HERO1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "HERO1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "ICEHOCK1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "ICEHOCK1/rom.bin",
+                "notes": [
+                    "RPF contains 13 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif"
+                ]
+            },
+            {
+                "game": "KABOBBE1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "KABOBBE1/rom.bin",
+                "notes": [
+                    "RPF contains 10 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif"
+                ]
+            },
+            {
+                "game": "THWOCKE1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "THWOCKE1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, manual_orig.htm, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif"
+                ]
+            },
+            {
+                "game": "KABOOM1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "KABOOM1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "KEYSTON1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "KEYSTON1/rom.bin",
+                "notes": [
+                    "RPF contains 13 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif"
+                ]
+            },
+            {
+                "game": "LASERBL1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "LASERBL1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "MEGAMAN1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "MEGAMAN1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "MOONSWE1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "MOONSWE1/rom.bin",
+                "notes": [
+                    "RPF contains 9 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif"
+                ]
+            },
+            {
+                "game": "OINK1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "OINK1/rom.bin",
+                "notes": [
+                    "RPF contains 16 files: cover.gif, manual.htm, rom.bin, manual_orig.htm, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif, image009.gif"
+                ]
+            },
+            {
+                "game": "PETEROS1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "PETEROS1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, box2 copy.gif, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif"
+                ]
+            },
+            {
+                "game": "PITFALL1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "PITFALL1/rom.bin",
+                "notes": [
+                    "RPF contains 13 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif"
+                ]
+            },
+            {
+                "game": "PITFALL2",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "PITFALL2/rom.bin",
+                "notes": [
+                    "RPF contains 11 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif"
+                ]
+            },
+            {
+                "game": "PLAQUE1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "PLAQUE1/rom.bin",
+                "notes": [
+                    "RPF contains 15 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif, image009.gif"
+                ]
+            },
+            {
+                "game": "PRESSUR1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "PRESSUR1/rom.bin",
+                "notes": [
+                    "RPF contains 19 files: image010.gif, image011.gif, image012.gif, image013.gif, cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif, image009.gif"
+                ]
+            },
+            {
+                "game": "PRIVATE1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "PRIVATE1/rom.bin",
+                "notes": [
+                    "RPF contains 16 files: cover.gif, manual.htm, rom.bin, manual_orig.htm, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif, image009.gif"
+                ]
+            },
+            {
+                "game": "RAMPAGE1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "RAMPAGE1/rom.bin",
+                "notes": [
+                    "RPF contains 11 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif"
+                ]
+            },
+            {
+                "game": "RIVERR1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "RIVERR1/rom.bin",
+                "notes": [
+                    "RPF contains 13 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif"
+                ]
+            },
+            {
+                "game": "RIVERR2",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "RIVERR2/rom.bin",
+                "notes": [
+                    "RPF contains 8 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif"
+                ]
+            },
+            {
+                "game": "ROBOTT1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "ROBOTT1/rom.bin",
+                "notes": [
+                    "RPF contains 13 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif"
+                ]
+            },
+            {
+                "game": "SEAQUES1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "SEAQUES1/rom.bin",
+                "notes": [
+                    "RPF contains 13 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif"
+                ]
+            },
+            {
+                "game": "SKATEBO1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "SKATEBO1/rom.bin",
+                "notes": [
+                    "RPF contains 11 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif"
+                ]
+            },
+            {
+                "game": "SKIING1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "SKIING1/rom.bin",
+                "notes": [
+                    "RPF contains 14 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif"
+                ]
+            },
+            {
+                "game": "SKYJINK1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "SKYJINK1/rom.bin",
+                "notes": [
+                    "RPF contains 13 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif"
+                ]
+            },
+            {
+                "game": "SPACESH1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "SPACESH1/rom.bin",
+                "notes": [
+                    "RPF contains 28 files: image010.gif, image011.gif, image012.gif, image013.gif, image014.gif, image015.gif, image016.gif, image017.gif, image018.gif, image019.gif, cover.gif, image020.gif, image021.gif, image022.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif, image009.gif"
+                ]
+            },
+            {
+                "game": "SPIDER1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "SPIDER1/rom.bin",
+                "notes": [
+                    "RPF contains 18 files: image010.gif, image011.gif, image012.gif, cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif, image009.gif"
+                ]
+            },
+            {
+                "game": "STAMPED1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "STAMPED1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "STARMAS1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "STARMAS1/rom.bin",
+                "notes": [
+                    "RPF contains 14 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif, image007.gif, image008.gif"
+                ]
+            },
+            {
+                "game": "TENNIS1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "TENNIS1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            },
+            {
+                "game": "TITLEMA1",
+                "system": "Atari 2600",
+                "status": "good",
+                "filename": "TITLEMA1/rom.bin",
+                "notes": [
+                    "RPF contains 12 files: cover.gif, manual.htm, rom.bin, box1.gif, box2.gif, rom.vis, image001.gif, image002.gif, image003.gif, image004.gif, image005.gif, image006.gif"
+                ]
+            }
+        ],
+        "notes": {}
+    }
+}
