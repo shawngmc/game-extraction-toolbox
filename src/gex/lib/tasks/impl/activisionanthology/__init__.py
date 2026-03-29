@@ -30,9 +30,13 @@ def _detect_overdump(data):
     Returns the base block size if an overdump is detected, or None.
     For example, a 4096-byte ROM repeated 4 times in 16384 bytes
     would return 4096.
+
+    Checks ÷4 before ÷2 so that quadrupled ROMs are caught in one
+    pass, but does not check ÷8 to avoid stripping Atari 2600
+    hardware mirroring (2K ROMs in 4K chips).
     """
     size = len(data)
-    for divisor in [2, 4, 8]:
+    for divisor in [4, 2]:
         if size % divisor != 0:
             continue
         block_size = size // divisor
