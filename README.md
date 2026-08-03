@@ -135,6 +135,7 @@ These are noted in the documentation for each script. If you think a ROM is misi
  **Mega Man Battle Network Legacy Collection 1**| 100%           | Y                | 
  **Mega Man Battle Network Legacy Collection 2**| 100%           | Y                | 
  **Mega Man X Legacy Collection 1**             | 75%            | Y                | X4 doesn't appear to be ROM based  
+ **Mortal Kombat: Legacy Kollection**            | 96%            | Y                | Extracts cartridge/disc images and MAME-style arcade sets; WaveNet is preserved but not supported by upstream MAME.
  **Namco Arcade Game Series: Dig Dug**          | 100%           | Y                |   
  **Namco Arcade Game Series: Galaga**           | 100%           | Y                |   
  **Namco Arcade Game Series: Ms. Pac-Man**      | 100%           | Y                |   
