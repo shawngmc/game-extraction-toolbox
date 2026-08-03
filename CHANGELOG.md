@@ -1,3 +1,11 @@
+# Unreleased
+- Added Collections
+  - mklk: Mortal Kombat: Legacy Kollection
+    - Extracts 14 console/handheld ROMs and the PlayStation BIN/CUE images
+    - Reconstructs seven MAME-style arcade sets from packed memory regions
+    - Reads loose assets, `assets.zip`, or encrypted `assets.pie` in place
+    - Optionally preserves the unsupported Ultimate Mortal Kombat 3 WaveNet set
+
 # 0.2.0
 - Fixes
   - Remove external compiled dependencies 
