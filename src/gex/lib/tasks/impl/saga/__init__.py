@@ -2,10 +2,6 @@
 from collections import namedtuple
 import logging
 import os
-import lz4
-import UnityPy
-import lz4.block
-import lz4.frame
 from gex.lib.tasks.basetask import BaseTask
 from gex.lib.utils.blob import transforms
 from gex.lib.tasks import helpers
@@ -38,7 +34,9 @@ See https://github.com/farmerbb/RED-Project/issues/39 for more info.
         # - The files are UnityFS BundleFiles
         # - The compression is LZ4HC, and there are no alignment fixes to apply
         # - We know the entries are SerializedFile
-
+        # lz4 is not a declared dependency, so import it only when this
+        # (currently unused) method runs, to keep `tasks list` working.
+        import lz4.block
 
         BlockInfo = namedtuple("BlockInfo", "uncompressedSize compressedSize flags")
         DirectoryInfoFS = namedtuple("DirectoryInfoFS", "offset size flags path")
