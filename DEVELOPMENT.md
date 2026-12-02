@@ -4,6 +4,10 @@
 2. Run ```pip install -e --user .``` from the root project folder
 
 
+### Tests
+See `tests/README.md`. Run `pip install -e ".[test]"` then `pytest`. Extraction tests need your own game files via `GEX_SRC_ROOT` or `GEX_SRC_<TASK>`; never commit them.
+
+
 ## Deployment
 ### Setup
 1. Install pipx (see README)

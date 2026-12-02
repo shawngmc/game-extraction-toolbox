@@ -17,6 +17,11 @@ dependencies = [
   'texttable >= 1.6.4'
 ]
 
+[project.optional-dependencies]
+test = [
+  "pytest >= 7.0",
+]
+
 [project.urls]
 "Homepage" = "https://github.com/shawngmc/game-extraction-toolbox"
 "Bug Tracker" = "https://github.com/shawngmc/game-extraction-toolbox/issues"
@@ -27,3 +32,7 @@ build-backend = "setuptools.build_meta"
 
 [project.scripts]
 gextoolbox = "gex.toolbox:cli"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
